@@ -23,11 +23,6 @@ venv/
 /backend/data/vector_store/
 /frontend/.bolt/
 
-# Trọng số nặng (cách lấy: xem README.md)
-/backend/best_resnet50/
-/backend/best_vit_b16/
-/backend/data/leaf_gate/dinov2_small.safetensors
-
 # Tài liệu gốc của bên khác; ứng dụng chỉ cần data/processed/
 /backend/data/raw/*.pdf
 

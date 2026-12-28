@@ -1,0 +1,6 @@
+# Trọng số mô hình: giữ nguyên từng byte, không đổi ký tự xuống dòng
+/backend/best_resnet50/** -text -diff
+/backend/best_vit_b16/** -text -diff
+*.pth binary
+*.safetensors binary
+*.npz binary

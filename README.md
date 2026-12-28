@@ -41,17 +41,16 @@ Lệnh cuối tạo kho vector từ `data/processed/chunks.jsonl`. Lần đầu 
 
 ### 2. Trọng số mô hình ảnh
 
-| Tệp | Trong kho | Ghi chú |
-|:---|:---:|:---|
-| `best_densenet121 (1).pth` | Có | Đủ để nhận diện ảnh |
-| `best_resnet50/`, `best_vit_b16/` | Không | Khoảng 420 MB, đặt vào `backend/`. Thiếu thì ứng dụng tự bỏ qua |
-| `data/leaf_gate/dinov2_small.safetensors` | Không | Tải bằng lệnh dưới. Thiếu thì ảnh không phải lá chè **không bị chặn** |
+Đã có sẵn trong kho (khoảng 530 MB), không cần tải thêm:
 
-Chạy trong thư mục `backend`:
+| Tệp trong `backend/` | Mô hình |
+|:---|:---|
+| `best_densenet121 (1).pth` | DenseNet121 |
+| `best_resnet50/` | ResNet50 |
+| `best_vit_b16/` | ViT-B/16 |
+| `data/leaf_gate/dinov2_small.safetensors` | DINOv2-small, dùng cho cổng chặn ảnh không phải lá chè |
 
-```powershell
-curl.exe -L -o data/leaf_gate/dinov2_small.safetensors https://huggingface.co/timm/vit_small_patch14_dinov2.lvd142m/resolve/main/model.safetensors
-```
+Tệp DINOv2 lấy nguyên từ [timm/vit_small_patch14_dinov2.lvd142m](https://huggingface.co/timm/vit_small_patch14_dinov2.lvd142m), của Meta AI, giấy phép [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 ### 3. Mô hình ngôn ngữ cho chatbot
 
@@ -84,7 +83,7 @@ Chạy trong thư mục `backend`:
 
 ```powershell
 python -m unittest test_rag_pipeline   # phần RAG, không cần LM Studio
-python test_api.py                     # toàn bộ API, cần đủ trọng số ở bước 2
+python test_api.py                     # toàn bộ API
 ```
 
 ## Nguồn tài liệu
