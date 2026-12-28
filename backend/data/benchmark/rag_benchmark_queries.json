@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q01",
+    "category": "vi_accented",
+    "query": "bệnh đốm rong trên lá chè trị thế nào",
+    "expected_chunks": ["supp_01_benh_dom_rong"]
+  },
+  {
+    "id": "q02",
+    "category": "vi_accented",
+    "query": "bệnh đốm nâu trên lá chè dùng thuốc gì",
+    "expected_chunks": ["p3_10_benh_dom_nau"]
+  },
+  {
+    "id": "q03",
+    "category": "vi_accented",
+    "query": "bệnh chấm xám hại chè có triệu chứng gì",
+    "expected_chunks": ["p3_09_benh_cham_xam"]
+  },
+  {
+    "id": "q04",
+    "category": "vi_accented",
+    "query": "bọ xít muỗi chích hút búp chè non gây hại thế nào",
+    "expected_chunks": ["p3_03_bo_xit_muoi"]
+  },
+  {
+    "id": "q05",
+    "category": "vi_accented",
+    "query": "nhện đỏ nâu làm mặt trên lá chè chuyển màu đồng",
+    "expected_chunks": ["p3_04_nhen_do_nau"]
+  },
+  {
+    "id": "q06",
+    "category": "vi_accented",
+    "query": "rầy xanh chích hút đọt non làm mép lá cong lên",
+    "expected_chunks": ["p3_01_ray_xanh"]
+  },
+  {
+    "id": "q07",
+    "category": "vi_accented",
+    "query": "bọ cánh tơ gây hại trên búp và tôm chè",
+    "expected_chunks": ["p3_02_bo_canh_to"]
+  },
+  {
+    "id": "q08",
+    "category": "vi_accented",
+    "query": "bệnh phồng lá chè vào mùa mưa có biểu hiện gì",
+    "expected_chunks": ["p3_07_benh_phong_la"]
+  },
+  {
+    "id": "q09",
+    "category": "vi_no_accent",
+    "query": "benh dom rong tao do tren la che",
+    "expected_chunks": ["supp_01_benh_dom_rong"]
+  },
+  {
+    "id": "q10",
+    "category": "vi_no_accent",
+    "query": "benh dom nau thoi nau la che xu ly ra sao",
+    "expected_chunks": ["p3_10_benh_dom_nau"]
+  },
+  {
+    "id": "q11",
+    "category": "vi_no_accent",
+    "query": "benh cham xam la che co vong dong tam",
+    "expected_chunks": ["p3_09_benh_cham_xam"]
+  },
+  {
+    "id": "q12",
+    "category": "vi_no_accent",
+    "query": "bo xit muoi chich bup che non",
+    "expected_chunks": ["p3_03_bo_xit_muoi"]
+  },
+  {
+    "id": "q13",
+    "category": "vi_no_accent",
+    "query": "nhen do nau lam la che chuyen mau hung do",
+    "expected_chunks": ["p3_04_nhen_do_nau"]
+  },
+  {
+    "id": "q14",
+    "category": "vi_no_accent",
+    "query": "ray xanh va bo canh to hai bup che",
+    "expected_chunks": ["p3_01_ray_xanh", "p3_02_bo_canh_to"]
+  },
+  {
+    "id": "q15",
+    "category": "bilingual_scientific",
+    "query": "Tea algal leaf spot Cephaleuros virescens",
+    "expected_chunks": ["supp_01_benh_dom_rong"]
+  },
+  {
+    "id": "q16",
+    "category": "bilingual_scientific",
+    "query": "Brown Blight Colletotrichum tea leaf",
+    "expected_chunks": ["p3_10_benh_dom_nau"]
+  },
+  {
+    "id": "q17",
+    "category": "bilingual_scientific",
+    "query": "Gray Blight Pestalotiopsis symptoms",
+    "expected_chunks": ["p3_09_benh_cham_xam"]
+  },
+  {
+    "id": "q18",
+    "category": "bilingual_scientific",
+    "query": "Helopeltis theivora tea mosquito bug",
+    "expected_chunks": ["p3_03_bo_xit_muoi"]
+  },
+  {
+    "id": "q19",
+    "category": "bilingual_scientific",
+    "query": "Red spider mite Oligonychus coffeae tea",
+    "expected_chunks": ["p3_04_nhen_do_nau"]
+  },
+  {
+    "id": "q20",
+    "category": "bilingual_scientific",
+    "query": "Blister Blight Exobasidium vexans",
+    "expected_chunks": ["p3_07_benh_phong_la"]
+  },
+  {
+    "id": "q21",
+    "category": "cultivation_processing",
+    "query": "độ pH và độ dốc đất trồng chè phù hợp",
+    "expected_chunks": ["pi_01_chon_dat_trong_che"]
+  },
+  {
+    "id": "q22",
+    "category": "cultivation_processing",
+    "query": "giống chè Kim Tuyên Phúc Vân Tiên và mật độ trồng",
+    "expected_chunks": ["pi_06_giong_che_va_mat_do_trong"]
+  },
+  {
+    "id": "q23",
+    "category": "cultivation_processing",
+    "query": "lượng phân bón cho chè kiến thiết cơ bản 2 tuổi",
+    "expected_chunks": ["pi_15_bon_phan_cho_che_kien_thiet_co_ban"]
+  },
+  {
+    "id": "q24",
+    "category": "cultivation_processing",
+    "query": "kỹ thuật đốn phớt đốn lửng cho chè kinh doanh",
+    "expected_chunks": ["pii_01_don_che"]
+  },
+  {
+    "id": "q25",
+    "category": "cultivation_processing",
+    "query": "nhiệt độ sao diệt men chè xanh bằng thùng quay",
+    "expected_chunks": ["pv_02_che_bien_che_xanh_part1"]
+  },
+  {
+    "id": "q26",
+    "category": "pesticide_safety",
+    "query": "thời gian cách ly sau khi phun thuốc 48 giờ mới vào vườn",
+    "expected_chunks": ["p4_01_khai_niem_cach_ly"]
+  },
+  {
+    "id": "q27",
+    "category": "pesticide_safety",
+    "query": "phân nhóm dạng thuốc bột thấm nước WP và thuốc nước EC",
+    "expected_chunks": ["p4_02_phan_nhom_dang_thuoc"]
+  },
+  {
+    "id": "q28",
+    "category": "pesticide_safety",
+    "query": "phân loại độ độc thuốc bảo vệ thực vật nhóm I II III",
+    "expected_chunks": ["p4_03_phan_loai_do_doc"]
+  },
+  {
+    "id": "q29",
+    "category": "pesticide_safety",
+    "query": "nguyên tắc 4 đúng khi phun thuốc bảo vệ thực vật",
+    "expected_chunks": ["p4_04_nguyen_tac_4_dung"]
+  },
+  {
+    "id": "q30",
+    "category": "pesticide_safety",
+    "query": "bệnh dán cao và bệnh khô cành nhắc hóa chất Carbendazim Benlate",
+    "expected_chunks": ["p3_11_benh_dan_cao", "p3_12_benh_kho_canh"]
+  }
+]

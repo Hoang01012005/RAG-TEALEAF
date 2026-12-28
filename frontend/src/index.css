@@ -1,0 +1,248 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: 19 42 30;
+  --color-cream: 247 245 238;
+
+  --color-primary: 27 59 43;
+  --color-primary-hover: 45 90 64;
+  --color-primary-soft: 227 236 215;
+  --color-on-primary: 250 248 241;
+  --color-bud: 197 224 133;
+  --color-background: 247 245 238;
+  --color-card: 253 252 248;
+  --color-hover: 238 236 225;
+  --color-border: 222 219 205;
+  --color-text: 19 42 30;
+  --color-muted: 92 104 93;
+
+  --color-side: 17 36 27;
+  --color-side-hover: 28 52 40;
+  --color-side-active: 37 65 50;
+  --color-side-border: 41 58 50;
+  --color-side-text: 240 238 226;
+  --color-side-muted: 156 176 160;
+
+  --color-warning: 133 77 14;
+  --color-warning-soft: 253 244 220;
+  --color-warning-border: 236 214 164;
+  --color-danger: 172 34 34;
+  --color-danger-soft: 253 240 236;
+  --color-danger-border: 243 201 193;
+
+  --hill-sky: 231 236 217;
+  --hill-far: 188 214 190;
+  --hill-mid: 124 168 134;
+  --hill-near: 52 104 76;
+  --hill-bush: 104 153 88;
+
+  --glass-composer: rgba(253, 252, 248, 0.92);
+  --glass-composer-border: rgba(19, 42, 30, 0.12);
+  --glass-card: rgba(252, 250, 244, 0.86);
+  --glass-card-hover: rgba(255, 254, 250, 0.96);
+  --glass-card-border: rgba(255, 255, 255, 0.65);
+  --glass-tabs: rgba(19, 42, 30, 0.72);
+  --focus-halo: rgba(197, 224, 133, 0.32);
+  --scrim-top: rgba(247, 245, 238, 0.45);
+  --scrim-bottom: rgba(15, 32, 23, 0.55);
+}
+
+.dark {
+  --color-primary: 164 204 128;
+  --color-primary-hover: 184 218 150;
+  --color-primary-soft: 38 60 44;
+  --color-on-primary: 15 32 23;
+  --color-background: 17 27 21;
+  --color-card: 25 38 30;
+  --color-hover: 33 48 39;
+  --color-border: 46 62 52;
+  --color-text: 238 236 224;
+  --color-muted: 159 175 160;
+
+  --color-side: 12 22 17;
+  --color-side-hover: 25 40 32;
+  --color-side-active: 35 54 43;
+  --color-side-border: 34 46 39;
+
+  --color-warning: 241 200 120;
+  --color-warning-soft: 48 39 20;
+  --color-warning-border: 88 70 32;
+  --color-danger: 250 168 163;
+  --color-danger-soft: 56 27 27;
+  --color-danger-border: 104 48 47;
+
+  --hill-sky: 26 41 32;
+  --hill-far: 32 56 45;
+  --hill-mid: 34 70 53;
+  --hill-near: 24 54 40;
+  --hill-bush: 62 106 70;
+
+  --glass-composer: rgba(22, 36, 28, 0.9);
+  --glass-composer-border: rgba(240, 238, 226, 0.14);
+  --glass-card: rgba(22, 37, 29, 0.8);
+  --glass-card-hover: rgba(32, 50, 40, 0.94);
+  --glass-card-border: rgba(240, 238, 226, 0.14);
+  --glass-tabs: rgba(10, 22, 16, 0.72);
+  --focus-halo: rgba(197, 224, 133, 0.12);
+  --scrim-top: rgba(7, 18, 16, 0.2);
+  --scrim-bottom: rgba(6, 16, 12, 0.6);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-background text-text font-sans;
+  }
+  /* Chữ có chân dành cho tiêu đề trang; tiêu đề nhỏ dùng chung phông với nội dung */
+  h1 {
+    @apply font-display font-medium text-text;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  h2,
+  h3 {
+    @apply font-sans font-semibold tracking-tight text-text;
+    text-wrap: balance;
+  }
+  ::selection {
+    background: rgb(var(--color-bud) / 0.55);
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--color-primary) / 0.55);
+    outline-offset: 2px;
+  }
+  .on-side :focus-visible,
+  .glass-tabs :focus-visible {
+    outline-color: rgb(var(--color-bud) / 0.85);
+  }
+}
+
+@layer components {
+  /* Sương kem ở trên cho dễ đọc tiêu đề, tối dần ở đáy cho dòng lưu ý */
+  .scene-scrim {
+    background: linear-gradient(to bottom, var(--scrim-top), transparent 58%),
+      linear-gradient(to top, var(--scrim-bottom), transparent 38%);
+  }
+  .glass-composer {
+    background: var(--glass-composer);
+    border: 1px solid var(--glass-composer-border);
+    backdrop-filter: blur(16px);
+    box-shadow:
+      0 1px 2px rgba(19, 42, 30, 0.05),
+      0 6px 16px -4px rgba(19, 42, 30, 0.08),
+      0 22px 48px -16px rgba(19, 42, 30, 0.2);
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s;
+  }
+  .glass-composer:focus-within,
+  .glass-composer[data-dropping] {
+    border-color: rgb(var(--color-primary) / 0.45);
+    box-shadow:
+      0 0 0 4px var(--focus-halo),
+      0 22px 48px -16px rgba(19, 42, 30, 0.24);
+  }
+  .glass-card {
+    background: var(--glass-card);
+    border: 1px solid var(--glass-card-border);
+    backdrop-filter: blur(14px);
+    transition:
+      background-color 0.2s,
+      box-shadow 0.25s;
+  }
+  .glass-card:hover:not(:disabled) {
+    background: var(--glass-card-hover);
+    box-shadow: 0 14px 28px -14px rgba(19, 42, 30, 0.4);
+  }
+  /* Vệt sáng chạy qua chữ trong lúc chờ (beUI: TextShimmer) */
+  .text-shimmer {
+    background: linear-gradient(110deg, rgb(var(--color-muted)) 30%, rgb(var(--color-bud)) 50%, rgb(var(--color-muted)) 70%) 0 0 / 200%
+      100%;
+    background-clip: text;
+    color: transparent;
+    animation: text-shimmer 2.2s linear infinite;
+  }
+  .still .text-shimmer {
+    background: none;
+    color: rgb(var(--color-muted));
+  }
+  .glass-tabs {
+    background: var(--glass-tabs);
+    backdrop-filter: blur(12px);
+  }
+}
+
+/* Chuyển màn hình: nền mờ chéo nhanh, ô hỏi và ảnh lá trượt tới chỗ mới */
+::view-transition-group(*) {
+  animation-duration: 0.55s;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.35s;
+}
+
+/* Đổi sáng tối: cả trang là một lớp, màu mới loang ra từ nút vừa bấm */
+html[data-theme-reveal] body * {
+  view-transition-name: none !important;
+}
+html[data-theme-reveal]::view-transition-old(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html[data-theme-reveal]::view-transition-new(root) {
+  mix-blend-mode: normal;
+  animation: theme-reveal 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+@keyframes theme-reveal {
+  from {
+    clip-path: circle(0% at var(--reveal-origin, 50% 50%));
+  }
+  to {
+    clip-path: circle(150% at var(--reveal-origin, 50% 50%));
+  }
+}
+@keyframes text-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* Vệt sáng quét qua ảnh trong lúc chờ mô hình */
+.scan-light {
+  mask-image: linear-gradient(transparent 38%, #000 48%, #000 52%, transparent 62%);
+  mask-size: 100% 300%;
+  animation: scan 1.9s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
+}
+@keyframes scan {
+  from {
+    mask-position: 0 72%;
+  }
+  to {
+    mask-position: 0 28%;
+  }
+}
+
+.still,
+.still *,
+.still *::before,
+.still *::after {
+  animation-duration: 0.01ms !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--color-muted) / 0.35) transparent;
+}

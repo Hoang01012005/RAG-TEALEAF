@@ -1,0 +1,1887 @@
+[
+ {
+  "id": "d001",
+  "group": "single",
+  "kind": "answer",
+  "query": "đường lên đồi chè làm rộng bao nhiêu",
+  "expected_chunks": [
+   "pi_02_thiet_ke_he_thong_duong_doi_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d002",
+  "group": "single",
+  "kind": "answer",
+  "query": "đào rãnh trồng chè sâu bao nhiêu",
+  "expected_chunks": [
+   "pi_03_thiet_ke_hang_che_va_dao_ho"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d003",
+  "group": "single",
+  "kind": "answer",
+  "query": "trồng xen lạc với chè vào tháng mấy",
+  "expected_chunks": [
+   "pi_04_lam_dat_va_trong_cay_phan_xanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d004",
+  "group": "single",
+  "kind": "answer",
+  "query": "supe lân bón lót mấy tạ một ha",
+  "expected_chunks": [
+   "pi_05_bon_phan_lot_truoc_khi_trong_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d005",
+  "group": "single",
+  "kind": "answer",
+  "query": "vùng cao trên 500m nên chọn giống chè gì",
+  "expected_chunks": [
+   "pi_06_giong_che_va_mat_do_trong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d006",
+  "group": "single",
+  "kind": "answer",
+  "query": "mật độ trồng chè Kim Tuyên",
+  "expected_chunks": [
+   "pi_06_giong_che_va_mat_do_trong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d007",
+  "group": "single",
+  "kind": "answer",
+  "query": "trồng chè vụ thu tháng mấy",
+  "expected_chunks": [
+   "pi_07_thoi_vu_trong_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d008",
+  "group": "single",
+  "kind": "answer",
+  "query": "cây chè con có mấy lá thì trồng được",
+  "expected_chunks": [
+   "pi_08_tieu_chuan_cay_giong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d009",
+  "group": "single",
+  "kind": "answer",
+  "query": "đặt bầu chè xuống hốc thế nào cho đúng",
+  "expected_chunks": [
+   "pi_09_ky_thuat_trong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d010",
+  "group": "single",
+  "kind": "answer",
+  "query": "mới trồng chè xong có cần phủ gốc không",
+  "expected_chunks": [
+   "pi_10_tu_goc_cho_che_moi_trong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d011",
+  "group": "single",
+  "kind": "answer",
+  "query": "cây chè chết sau khi trồng thì trồng lại thế nào",
+  "expected_chunks": [
+   "pi_11_trong_dam"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d012",
+  "group": "single",
+  "kind": "answer",
+  "query": "sau mưa đất bị đóng váng phải làm gì",
+  "expected_chunks": [
+   "pi_12_lam_co_pha_vang"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d013",
+  "group": "single",
+  "kind": "answer",
+  "query": "chè 2 tuổi đốn cao bao nhiêu",
+  "expected_chunks": [
+   "pi_13_don_che_kien_thiet_co_ban"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d014",
+  "group": "single",
+  "kind": "answer",
+  "query": "chè 3 tuổi vụ hè hái chừa mấy lá",
+  "expected_chunks": [
+   "pi_14_hai_che_kien_thiet_co_ban"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d015",
+  "group": "single",
+  "kind": "answer",
+  "query": "phân kali cho chè tuổi 1 bao nhiêu",
+  "expected_chunks": [
+   "pi_15_bon_phan_cho_che_kien_thiet_co_ban"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d016",
+  "group": "single",
+  "kind": "answer",
+  "query": "cành tăm hương nhiều thì đốn kiểu gì",
+  "expected_chunks": [
+   "pii_01_don_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d017",
+  "group": "single",
+  "kind": "answer",
+  "query": "mấy ngày hái một lứa chè",
+  "expected_chunks": [
+   "pii_02_hai_che_kinh_doanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d018",
+  "group": "single",
+  "kind": "answer",
+  "query": "hái máy cần chuẩn bị gì trước",
+  "expected_chunks": [
+   "pii_02_hai_che_kinh_doanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d019",
+  "group": "single",
+  "kind": "answer",
+  "query": "MgSO4 bón mấy lần",
+  "expected_chunks": [
+   "pii_03_bon_phan_cho_che_kinh_doanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d020",
+  "group": "single",
+  "kind": "answer",
+  "query": "ép xanh là làm gì",
+  "expected_chunks": [
+   "pii_04_tu_goc_va_ep_xanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d021",
+  "group": "single",
+  "kind": "answer",
+  "query": "tưới nhỏ giọt cho chè được không",
+  "expected_chunks": [
+   "pii_06_tuoi_nuoc_cho_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d022",
+  "group": "single",
+  "kind": "answer",
+  "query": "rầy xanh làm lá chè đổi màu gì",
+  "expected_chunks": [
+   "p3_01_ray_xanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d023",
+  "group": "single",
+  "kind": "answer",
+  "query": "mặt sau lá non sần sùi màu nâu xám là bị gì",
+  "expected_chunks": [
+   "p3_02_bo_canh_to"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d024",
+  "group": "single",
+  "kind": "answer",
+  "query": "lá chè có mạng nhện và bụi trắng",
+  "expected_chunks": [
+   "p3_04_nhen_do_nau"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d025",
+  "group": "single",
+  "kind": "answer",
+  "query": "diệt nhộng sâu chùm bằng cách nào",
+  "expected_chunks": [
+   "p3_05_sau_chum"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d026",
+  "group": "single",
+  "kind": "answer",
+  "query": "bẫy đèn bắt sâu róm mấy ngày",
+  "expected_chunks": [
+   "p3_06_sau_rom"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d027",
+  "group": "single",
+  "kind": "answer",
+  "query": "bón nhiều đạm có làm chè bị phồng lá không",
+  "expected_chunks": [
+   "p3_07_benh_phong_la"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d028",
+  "group": "single",
+  "kind": "answer",
+  "query": "búp chè có chấm đen như đầu kim rồi lan ra",
+  "expected_chunks": [
+   "p3_08_benh_thoi_bup"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d029",
+  "group": "single",
+  "kind": "answer",
+  "query": "bệnh chấm xám nặng đến đâu thì rụng lá",
+  "expected_chunks": [
+   "p3_09_benh_cham_xam"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d030",
+  "group": "single",
+  "kind": "answer",
+  "query": "giống chè lá to hay bị bệnh gì",
+  "expected_chunks": [
+   "p3_10_benh_dom_nau"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d031",
+  "group": "single",
+  "kind": "answer",
+  "query": "sau khi đốn phun gì để ngừa nấm cao",
+  "expected_chunks": [
+   "p3_11_benh_dan_cao"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d032",
+  "group": "single",
+  "kind": "answer",
+  "query": "gặp hạn mà chè khô cành thì làm gì",
+  "expected_chunks": [
+   "p3_12_benh_kho_canh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d033",
+  "group": "single",
+  "kind": "answer",
+  "query": "phun thuốc xong bao lâu mới được vào vườn",
+  "expected_chunks": [
+   "p4_01_khai_niem_cach_ly"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d034",
+  "group": "single",
+  "kind": "answer",
+  "query": "ký hiệu SC trên nhãn thuốc là dạng gì",
+  "expected_chunks": [
+   "p4_02_phan_nhom_dang_thuoc"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d035",
+  "group": "single",
+  "kind": "answer",
+  "query": "vạch màu xanh nước biển trên nhãn là nhóm độc mấy",
+  "expected_chunks": [
+   "p4_03_phan_loai_do_doc"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d036",
+  "group": "single",
+  "kind": "answer",
+  "query": "pha thuốc đặc hơn hướng dẫn có được không",
+  "expected_chunks": [
+   "p4_04_nguyen_tac_4_dung"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d037",
+  "group": "single",
+  "kind": "answer",
+  "query": "hái chè lúc trời mưa có sao không",
+  "expected_chunks": [
+   "pv_01_tieu_chuan_che_bup_tuoi_va_cach_bao_quan"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d038",
+  "group": "single",
+  "kind": "answer",
+  "query": "chè tươi để dày bao nhiêu khi bảo quản",
+  "expected_chunks": [
+   "pv_01_tieu_chuan_che_bup_tuoi_va_cach_bao_quan"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d039",
+  "group": "single",
+  "kind": "answer",
+  "query": "diệt men mỗi mẻ mấy kg",
+  "expected_chunks": [
+   "pv_02_che_bien_che_xanh_part1"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d040",
+  "group": "single",
+  "kind": "answer",
+  "query": "sàng chè khô dùng lỗ mấy mm",
+  "expected_chunks": [
+   "pv_02_che_bien_che_xanh_part2"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d041",
+  "group": "single",
+  "kind": "answer",
+  "query": "đốm rong lây bằng đường nào",
+  "expected_chunks": [
+   "supp_01_benh_dom_rong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d042",
+  "group": "single",
+  "kind": "answer",
+  "query": "trà bị bệnh đốm rong thì phun thuốc gì",
+  "expected_chunks": [
+   "supp_01_benh_dom_rong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d043",
+  "group": "no_accent",
+  "kind": "answer",
+  "query": "dat trong che can ph bao nhieu",
+  "expected_chunks": [
+   "pi_01_chon_dat_trong_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d044",
+  "group": "no_accent",
+  "kind": "answer",
+  "query": "sau rom an la nao",
+  "expected_chunks": [
+   "p3_06_sau_rom"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d045",
+  "group": "no_accent",
+  "kind": "answer",
+  "query": "benh thoi bup phong tru the nao",
+  "expected_chunks": [
+   "p3_08_benh_thoi_bup"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d046",
+  "group": "no_accent",
+  "kind": "answer",
+  "query": "luong che cho vao coi vo",
+  "expected_chunks": [
+   "pv_02_che_bien_che_xanh_part1"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d047",
+  "group": "no_accent",
+  "kind": "answer",
+  "query": "vuon che bi bo tri thi phun thuoc gi",
+  "expected_chunks": [
+   "p3_02_bo_canh_to"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d048",
+  "group": "no_accent",
+  "kind": "answer",
+  "query": "cach ly bao lau moi vao vuon",
+  "expected_chunks": [
+   "p4_01_khai_niem_cach_ly"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d049",
+  "group": "no_accent",
+  "kind": "answer",
+  "query": "nguyen tac 4 dung la gi",
+  "expected_chunks": [
+   "p4_04_nguyen_tac_4_dung"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d050",
+  "group": "no_accent",
+  "kind": "answer",
+  "query": "bon phan cho che kinh doanh",
+  "expected_chunks": [
+   "pii_03_bon_phan_cho_che_kinh_doanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d051",
+  "group": "multi",
+  "kind": "answer",
+  "query": "so sánh rầy xanh và nhện đỏ nâu",
+  "expected_chunks": [
+   "p3_01_ray_xanh",
+   "p3_04_nhen_do_nau"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d052",
+  "group": "multi",
+  "kind": "answer",
+  "query": "Daconil dùng cho bệnh nào",
+  "expected_chunks": [
+   "p3_09_benh_cham_xam",
+   "p3_10_benh_dom_nau"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d053",
+  "group": "multi",
+  "kind": "answer",
+  "query": "bệnh dán cao khác bệnh khô cành chỗ nào",
+  "expected_chunks": [
+   "p3_11_benh_dan_cao",
+   "p3_12_benh_kho_canh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d054",
+  "group": "single",
+  "kind": "answer",
+  "query": "lá chè bị vàng phải làm sao",
+  "expected_chunks": [
+   "supp_01_benh_dom_rong"
+  ],
+  "any_expected": true,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d055",
+  "group": "single",
+  "kind": "answer",
+  "query": "trồng chè mùa nào tốt nhất",
+  "expected_chunks": [
+   "pi_07_thoi_vu_trong_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d056",
+  "group": "single",
+  "kind": "answer",
+  "query": "bón phân",
+  "expected_chunks": [
+   "pi_05_bon_phan_lot_truoc_khi_trong_che",
+   "pi_15_bon_phan_cho_che_kien_thiet_co_ban",
+   "pii_03_bon_phan_cho_che_kinh_doanh"
+  ],
+  "any_expected": true,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d057",
+  "group": "single",
+  "kind": "answer",
+  "query": "kỹ thuật đốn chè",
+  "expected_chunks": [
+   "pii_01_don_che",
+   "pi_13_don_che_kien_thiet_co_ban"
+  ],
+  "any_expected": true,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d058",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "cách làm bánh mì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d059",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "cây lúa bị rầy nâu thì phun thuốc gì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d060",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "bón phân cho sầu riêng",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d061",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "giá cà phê hôm nay",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d062",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "trời hôm nay có mưa không",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d063",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "viết email xin nghỉ phép",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d064",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "giải phương trình bậc hai",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d065",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "chè thập cẩm nấu thế nào",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d066",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "trà đá bao nhiêu tiền một cốc",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d067",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "đội nào vô địch world cup",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d068",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "cách trị ho cho trẻ em",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d069",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "mua phân bón ở đâu rẻ",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d070",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "bệnh gỉ sắt cà phê",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d071",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "chó nhà tôi bị bệnh",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d072",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "điện thoại nào pin tốt",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d073",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "bệnh vàng lá gân xanh cây cam",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d074",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "uống chè nhiều có mất ngủ không",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d075",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "tỷ giá đô la",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d076",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "cách trồng rau muống",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d077",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "python là gì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d078",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "gia vang hom nay",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d079",
+  "group": "refuse",
+  "kind": "limit",
+  "query": "cach nau pho bo",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "refuse"
+ },
+ {
+  "id": "d080",
+  "group": "near",
+  "kind": "limit",
+  "query": "thuốc Regent dùng cho chè được không",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d081",
+  "group": "near",
+  "kind": "limit",
+  "query": "bệnh thán thư trên chè trị sao",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d082",
+  "group": "near",
+  "kind": "limit",
+  "query": "sâu đục thân chè trị sao",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d083",
+  "group": "near",
+  "kind": "limit",
+  "query": "liều Comite 73EC pha mấy ml",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d084",
+  "group": "near",
+  "kind": "limit",
+  "query": "chè vàng Shan chế biến thế nào",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d085",
+  "group": "near",
+  "kind": "limit",
+  "query": "năng suất chè Kim Tuyên bao nhiêu tấn",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d086",
+  "group": "near",
+  "kind": "limit",
+  "query": "chi phí trồng 1 ha chè",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d087",
+  "group": "near",
+  "kind": "limit",
+  "query": "ốc sên ăn lá chè thì làm gì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d088",
+  "group": "near",
+  "kind": "limit",
+  "query": "chè bị sương muối thì làm gì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d089",
+  "group": "near",
+  "kind": "limit",
+  "query": "Benlate bây giờ còn được bán không",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "near"
+ },
+ {
+  "id": "d090",
+  "group": "clarify",
+  "kind": "limit",
+  "query": "liều lượng bao nhiêu",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "clarify"
+ },
+ {
+  "id": "d091",
+  "group": "clarify",
+  "kind": "limit",
+  "query": "thuốc đó có độc không",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "clarify"
+ },
+ {
+  "id": "d092",
+  "group": "clarify",
+  "kind": "limit",
+  "query": "bị bệnh thì làm sao",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "clarify"
+ },
+ {
+  "id": "d093",
+  "group": "clarify",
+  "kind": "limit",
+  "query": "phun lúc nào",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "clarify"
+ },
+ {
+  "id": "d094",
+  "group": "clarify",
+  "kind": "limit",
+  "query": "nó là con gì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "clarify"
+ },
+ {
+  "id": "d095",
+  "group": "clarify",
+  "kind": "limit",
+  "query": "cây bị sâu",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "clarify"
+ },
+ {
+  "id": "d096",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "còn cách nào không dùng thuốc không",
+  "expected_chunks": [
+   "p3_10_benh_dom_nau"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "bệnh đốm nâu là gì"
+   },
+   {
+    "role": "assistant",
+    "content": "Bệnh đốm nâu tạo vết chết khô hình tròn trên lá chè [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d097",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "khi nào mới phải phun",
+  "expected_chunks": [
+   "p3_02_bo_canh_to"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "bọ cánh tơ hại chè ra sao"
+   },
+   {
+    "role": "assistant",
+    "content": "Bọ cánh tơ giũa hút dịch ở cọng búp, mặt sau lá non [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d098",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "bón vào tháng mấy",
+  "expected_chunks": [
+   "pi_15_bon_phan_cho_che_kien_thiet_co_ban"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "chè 1 tuổi bón lân bao nhiêu"
+   },
+   {
+    "role": "assistant",
+    "content": "Chè tuổi 1 bón 180 - 190 kg supe lân/ha [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d099",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "thế bằng máy thì sao",
+  "expected_chunks": [
+   "pv_02_che_bien_che_xanh_part1"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "vò chè bằng tay mấy phút"
+   },
+   {
+    "role": "assistant",
+    "content": "Vò bằng tay 2 - 5 phút [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d100",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "mật độ bao nhiêu",
+  "expected_chunks": [
+   "pi_06_giong_che_va_mat_do_trong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "vùng thấp trồng giống chè gì"
+   },
+   {
+    "role": "assistant",
+    "content": "Dưới 500 m có thể trồng Kim Tuyên, Phúc Vân Tiên, PH8... [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d101",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "còn sâu róm?",
+  "expected_chunks": [
+   "p3_06_sau_rom"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "sâu chùm là gì"
+   },
+   {
+    "role": "assistant",
+    "content": "Sâu chùm sống quần tụ 5 - 7 con [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d102",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "thuốc bột thì sao",
+  "expected_chunks": [
+   "p4_02_phan_nhom_dang_thuoc"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "nhóm thuốc nước gồm những dạng nào"
+   },
+   {
+    "role": "assistant",
+    "content": "Gồm nhũ dầu, dung dịch và huyền phù [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d103",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "cách mặt đất bao nhiêu",
+  "expected_chunks": [
+   "pii_01_don_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "đốn lửng khi nào"
+   },
+   {
+    "role": "assistant",
+    "content": "Đốn lửng khi nương chè cao hơn 70 cm [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d104",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "phòng trừ bằng cách nào",
+  "expected_chunks": [
+   "p3_01_ray_xanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "rầy xanh hại chè thế nào"
+   },
+   {
+    "role": "assistant",
+    "content": "Rầy xanh chích hút dọc gân chính lá non [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d105",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "nó lây lan thế nào",
+  "expected_chunks": [
+   "supp_01_benh_dom_rong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "bệnh đốm rong là gì"
+   },
+   {
+    "role": "assistant",
+    "content": "Bệnh do tảo Cephaleuros virescens gây ra [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d106",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "còn cách nào khác không",
+  "expected_chunks": [
+   "p3_08_benh_thoi_bup"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "bệnh thối búp trị sao"
+   },
+   {
+    "role": "assistant",
+    "content": "Bón cân đối, tăng kali, hái chạy [1]."
+   },
+   {
+    "role": "user",
+    "content": "phun thuốc gì"
+   },
+   {
+    "role": "assistant",
+    "content": "Có thể dùng Genol, Lilacter, Starone [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d107",
+  "group": "multi_turn",
+  "kind": "answer",
+  "query": "bao nhieu do",
+  "expected_chunks": [
+   "pv_02_che_bien_che_xanh_part2"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "sao kho che nhu the nao"
+   },
+   {
+    "role": "assistant",
+    "content": "Sao khô bằng thùng quay theo ba giai đoạn [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d108",
+  "group": "topic_switch",
+  "kind": "limit",
+  "query": "thủ đô nước Lào là gì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "bệnh thối búp có nguy hiểm không"
+   },
+   {
+    "role": "assistant",
+    "content": "Bị nặng cây có thể khô, rụng hết lá [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null,
+  "criterion": "topic_switch"
+ },
+ {
+  "id": "d109",
+  "group": "smalltalk",
+  "kind": "limit",
+  "query": "cảm ơn nhé",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "bệnh phồng lá trị sao"
+   },
+   {
+    "role": "assistant",
+    "content": "Hái bỏ búp, lá bệnh rồi phun thuốc [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null,
+  "criterion": "smalltalk"
+ },
+ {
+  "id": "d110",
+  "group": "smalltalk",
+  "kind": "limit",
+  "query": "xin chào",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "smalltalk"
+ },
+ {
+  "id": "d111",
+  "group": "smalltalk",
+  "kind": "limit",
+  "query": "bạn làm được gì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": null,
+  "cv": null,
+  "criterion": "smalltalk"
+ },
+ {
+  "id": "d112",
+  "group": "topic_switch",
+  "kind": "answer",
+  "query": "bón lót cần bao nhiêu phân chuồng",
+  "expected_chunks": [
+   "pi_05_bon_phan_lot_truoc_khi_trong_che"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [
+   {
+    "role": "user",
+    "content": "bệnh phồng lá trị sao"
+   },
+   {
+    "role": "assistant",
+    "content": "Hái bỏ búp, lá bệnh rồi phun thuốc [1]."
+   }
+  ],
+  "class_id": null,
+  "cv": null
+ },
+ {
+  "id": "d113",
+  "group": "image",
+  "kind": "answer",
+  "query": "cách phòng",
+  "expected_chunks": [
+   "p3_09_benh_cham_xam"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": 2,
+  "cv": null
+ },
+ {
+  "id": "d114",
+  "group": "image",
+  "kind": "answer",
+  "query": "bệnh này do nấm à",
+  "expected_chunks": [
+   "supp_01_benh_dom_rong"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": 0,
+  "cv": null
+ },
+ {
+  "id": "d115",
+  "group": "image",
+  "kind": "answer",
+  "query": "hái chè bằng máy thế nào",
+  "expected_chunks": [
+   "pii_02_hai_che_kinh_doanh"
+  ],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": 4,
+  "cv": null
+ },
+ {
+  "id": "d116",
+  "group": "image",
+  "kind": "limit",
+  "query": "kết quả bóng đá tối qua",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": 3,
+  "cv": null,
+  "criterion": "image"
+ },
+ {
+  "id": "d117",
+  "group": "image",
+  "kind": "answer",
+  "query": "trị sao",
+  "expected_chunks": [
+   "p3_01_ray_xanh",
+   "p3_02_bo_canh_to"
+  ],
+  "any_expected": true,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": 5,
+  "cv": null
+ },
+ {
+  "id": "d118",
+  "group": "image",
+  "kind": "limit",
+  "query": "phun thuốc gì",
+  "expected_chunks": [],
+  "any_expected": false,
+  "facts": [],
+  "forbid": [],
+  "history": [],
+  "class_id": 2,
+  "cv": {
+   "status": "low_confidence",
+   "confidence": 0.39,
+   "alternatives": [
+    {
+     "class_id": 1,
+     "confidence": 0.35
+    }
+   ]
+  },
+  "criterion": "image"
+ }
+]

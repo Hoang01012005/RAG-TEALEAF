@@ -1,0 +1,534 @@
+{
+  "generated_at": "2026-12-10T03:40:12.281353+00:00",
+  "rag": {
+    "chunk_count": 41,
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "embedder_warmup_ms": 10848.93,
+    "overall": {
+      "vector": {
+        "total_queries": 30,
+        "recall_1": 0.8,
+        "recall_3": 0.9667,
+        "recall_5": 0.9667,
+        "mrr": 0.8833,
+        "ndcg_5": 0.9052,
+        "avg_latency_ms": 14.37,
+        "p95_latency_ms": 17.54
+      },
+      "bm25": {
+        "total_queries": 30,
+        "recall_1": 0.9,
+        "recall_3": 1.0,
+        "recall_5": 1.0,
+        "mrr": 0.9444,
+        "ndcg_5": 0.9587,
+        "avg_latency_ms": 0.55,
+        "p95_latency_ms": 0.72
+      },
+      "hybrid": {
+        "total_queries": 30,
+        "recall_1": 0.9,
+        "recall_3": 1.0,
+        "recall_5": 1.0,
+        "mrr": 0.95,
+        "ndcg_5": 0.9631,
+        "avg_latency_ms": 13.58,
+        "p95_latency_ms": 18.47
+      }
+    },
+    "per_category": {
+      "vector": {
+        "vi_accented": {
+          "total": 8,
+          "recall_1": 1.0,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_5": 1.0,
+          "avg_latency_ms": 15.13
+        },
+        "vi_no_accent": {
+          "total": 6,
+          "recall_1": 0.3333,
+          "recall_3": 0.8333,
+          "recall_5": 0.8333,
+          "mrr": 0.5833,
+          "ndcg_5": 0.6488,
+          "avg_latency_ms": 14.95
+        },
+        "bilingual_scientific": {
+          "total": 6,
+          "recall_1": 0.6667,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 0.8333,
+          "ndcg_5": 0.877,
+          "avg_latency_ms": 14.98
+        },
+        "cultivation_processing": {
+          "total": 5,
+          "recall_1": 1.0,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_5": 1.0,
+          "avg_latency_ms": 12.61
+        },
+        "pesticide_safety": {
+          "total": 5,
+          "recall_1": 1.0,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_5": 1.0,
+          "avg_latency_ms": 13.46
+        }
+      },
+      "bm25": {
+        "vi_accented": {
+          "total": 8,
+          "recall_1": 0.75,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 0.875,
+          "ndcg_5": 0.9077,
+          "avg_latency_ms": 0.65
+        },
+        "vi_no_accent": {
+          "total": 6,
+          "recall_1": 1.0,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_5": 1.0,
+          "avg_latency_ms": 0.51
+        },
+        "bilingual_scientific": {
+          "total": 6,
+          "recall_1": 1.0,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_5": 1.0,
+          "avg_latency_ms": 0.31
+        },
+        "cultivation_processing": {
+          "total": 5,
+          "recall_1": 0.8,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 0.8667,
+          "ndcg_5": 0.9,
+          "avg_latency_ms": 0.59
+        },
+        "pesticide_safety": {
+          "total": 5,
+          "recall_1": 1.0,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_5": 1.0,
+          "avg_latency_ms": 0.67
+        }
+      },
+      "hybrid": {
+        "vi_accented": {
+          "total": 8,
+          "recall_1": 0.875,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 0.9375,
+          "ndcg_5": 0.9539,
+          "avg_latency_ms": 14.05
+        },
+        "vi_no_accent": {
+          "total": 6,
+          "recall_1": 0.8333,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 0.9167,
+          "ndcg_5": 0.9385,
+          "avg_latency_ms": 14.95
+        },
+        "bilingual_scientific": {
+          "total": 6,
+          "recall_1": 1.0,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_5": 1.0,
+          "avg_latency_ms": 11.3
+        },
+        "cultivation_processing": {
+          "total": 5,
+          "recall_1": 0.8,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 0.9,
+          "ndcg_5": 0.9262,
+          "avg_latency_ms": 12.55
+        },
+        "pesticide_safety": {
+          "total": 5,
+          "recall_1": 1.0,
+          "recall_3": 1.0,
+          "recall_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_5": 1.0,
+          "avg_latency_ms": 14.97
+        }
+      }
+    },
+    "misses_by_mode": {
+      "vector": [
+        {
+          "id": "q10",
+          "category": "vi_no_accent",
+          "query": "benh dom nau thoi nau la che xu ly ra sao",
+          "expected": [
+            "p3_10_benh_dom_nau"
+          ],
+          "top3_got": [
+            "supp_01_benh_dom_rong",
+            "p3_10_benh_dom_nau",
+            "p3_11_benh_dan_cao"
+          ],
+          "actual_rank": 2
+        },
+        {
+          "id": "q11",
+          "category": "vi_no_accent",
+          "query": "benh cham xam la che co vong dong tam",
+          "expected": [
+            "p3_09_benh_cham_xam"
+          ],
+          "top3_got": [
+            "supp_01_benh_dom_rong",
+            "p3_09_benh_cham_xam",
+            "p3_12_benh_kho_canh"
+          ],
+          "actual_rank": 2
+        },
+        {
+          "id": "q12",
+          "category": "vi_no_accent",
+          "query": "bo xit muoi chich bup che non",
+          "expected": [
+            "p3_03_bo_xit_muoi"
+          ],
+          "top3_got": [
+            "p3_01_ray_xanh",
+            "p3_03_bo_xit_muoi",
+            "supp_01_benh_dom_rong"
+          ],
+          "actual_rank": 2
+        },
+        {
+          "id": "q13",
+          "category": "vi_no_accent",
+          "query": "nhen do nau lam la che chuyen mau hung do",
+          "expected": [
+            "p3_04_nhen_do_nau"
+          ],
+          "top3_got": [
+            "supp_01_benh_dom_rong",
+            "pi_12_lam_co_pha_vang",
+            "pii_01_don_che"
+          ],
+          "actual_rank": null
+        },
+        {
+          "id": "q16",
+          "category": "bilingual_scientific",
+          "query": "Brown Blight Colletotrichum tea leaf",
+          "expected": [
+            "p3_10_benh_dom_nau"
+          ],
+          "top3_got": [
+            "p3_08_benh_thoi_bup",
+            "p3_10_benh_dom_nau",
+            "supp_01_benh_dom_rong"
+          ],
+          "actual_rank": 2
+        },
+        {
+          "id": "q17",
+          "category": "bilingual_scientific",
+          "query": "Gray Blight Pestalotiopsis symptoms",
+          "expected": [
+            "p3_09_benh_cham_xam"
+          ],
+          "top3_got": [
+            "supp_01_benh_dom_rong",
+            "p3_09_benh_cham_xam",
+            "p3_10_benh_dom_nau"
+          ],
+          "actual_rank": 2
+        }
+      ],
+      "bm25": [
+        {
+          "id": "q02",
+          "category": "vi_accented",
+          "query": "bệnh đốm nâu trên lá chè dùng thuốc gì",
+          "expected": [
+            "p3_10_benh_dom_nau"
+          ],
+          "top3_got": [
+            "supp_01_benh_dom_rong",
+            "p3_10_benh_dom_nau",
+            "p3_09_benh_cham_xam"
+          ],
+          "actual_rank": 2
+        },
+        {
+          "id": "q08",
+          "category": "vi_accented",
+          "query": "bệnh phồng lá chè vào mùa mưa có biểu hiện gì",
+          "expected": [
+            "p3_07_benh_phong_la"
+          ],
+          "top3_got": [
+            "supp_01_benh_dom_rong",
+            "p3_07_benh_phong_la",
+            "pi_04_lam_dat_va_trong_cay_phan_xanh"
+          ],
+          "actual_rank": 2
+        },
+        {
+          "id": "q21",
+          "category": "cultivation_processing",
+          "query": "độ pH và độ dốc đất trồng chè phù hợp",
+          "expected": [
+            "pi_01_chon_dat_trong_che"
+          ],
+          "top3_got": [
+            "pi_03_thiet_ke_hang_che_va_dao_ho",
+            "pi_04_lam_dat_va_trong_cay_phan_xanh",
+            "pi_01_chon_dat_trong_che"
+          ],
+          "actual_rank": 3
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "q08",
+          "category": "vi_accented",
+          "query": "bệnh phồng lá chè vào mùa mưa có biểu hiện gì",
+          "expected": [
+            "p3_07_benh_phong_la"
+          ],
+          "top3_got": [
+            "supp_01_benh_dom_rong",
+            "p3_07_benh_phong_la",
+            "p3_12_benh_kho_canh"
+          ],
+          "actual_rank": 2
+        },
+        {
+          "id": "q13",
+          "category": "vi_no_accent",
+          "query": "nhen do nau lam la che chuyen mau hung do",
+          "expected": [
+            "p3_04_nhen_do_nau"
+          ],
+          "top3_got": [
+            "supp_01_benh_dom_rong",
+            "p3_04_nhen_do_nau",
+            "pi_12_lam_co_pha_vang"
+          ],
+          "actual_rank": 2
+        },
+        {
+          "id": "q21",
+          "category": "cultivation_processing",
+          "query": "độ pH và độ dốc đất trồng chè phù hợp",
+          "expected": [
+            "pi_01_chon_dat_trong_che"
+          ],
+          "top3_got": [
+            "pi_03_thiet_ke_hang_che_va_dao_ho",
+            "pi_01_chon_dat_trong_che",
+            "pi_04_lam_dat_va_trong_cay_phan_xanh"
+          ],
+          "actual_rank": 2
+        }
+      ]
+    },
+    "class_coverage_7_of_7": {
+      "0": {
+        "disease": "Tea algal leaf spot",
+        "disease_vi": "Bệnh đốm rong (tảo) lá chè",
+        "mapped_chunks": [
+          "supp_01_benh_dom_rong"
+        ]
+      },
+      "1": {
+        "disease": "Brown Blight",
+        "disease_vi": "Bệnh thối nâu lá chè",
+        "mapped_chunks": [
+          "p3_10_benh_dom_nau"
+        ]
+      },
+      "2": {
+        "disease": "Gray Blight",
+        "disease_vi": "Bệnh chấm xám lá chè",
+        "mapped_chunks": [
+          "p3_09_benh_cham_xam"
+        ]
+      },
+      "3": {
+        "disease": "Helopeltis",
+        "disease_vi": "Bọ xít muỗi hại chè",
+        "mapped_chunks": [
+          "p3_03_bo_xit_muoi"
+        ]
+      },
+      "4": {
+        "disease": "Red spider",
+        "disease_vi": "Nhện đỏ hại chè",
+        "mapped_chunks": [
+          "p3_04_nhen_do_nau"
+        ]
+      },
+      "5": {
+        "disease": "Green mirid bug",
+        "disease_vi": "Bọ xít xanh / Bọ cánh tơ hại chè",
+        "mapped_chunks": [
+          "p3_01_ray_xanh",
+          "p3_02_bo_canh_to"
+        ]
+      },
+      "6": {
+        "disease": "Healthy leaf",
+        "disease_vi": "Lá chè khỏe mạnh",
+        "mapped_chunks": [
+          "pii_01_don_che",
+          "pii_02_hai_che_kinh_doanh",
+          "pii_03_bon_phan_cho_che_kinh_doanh",
+          "pii_04_tu_goc_va_ep_xanh",
+          "pii_05_quan_ly_co_dai",
+          "pii_06_tuoi_nuoc_cho_che"
+        ]
+      }
+    },
+    "safety_context_audit": {
+      "query": "cách trị bệnh đốm nâu (class_id=1, include_safety_chunks=True)",
+      "returned_chunks": [
+        "p3_10_benh_dom_nau",
+        "p4_01_khai_niem_cach_ly",
+        "p4_04_nguyen_tac_4_dung"
+      ],
+      "has_p4_01": true,
+      "has_p4_04": true
+    }
+  },
+  "cv": {
+    "device": "cpu",
+    "total_load_ms": 2520.59,
+    "models_meta": {
+      "densenet121": {
+        "name": "DenseNet121",
+        "params_m": 6.96,
+        "disk_size_mb": 27.14
+      },
+      "resnet50": {
+        "name": "ResNet50",
+        "params_m": 23.52,
+        "disk_size_mb": 89.98
+      },
+      "vit_b16": {
+        "name": "ViT-B/16",
+        "params_m": 85.8,
+        "disk_size_mb": 327.35
+      }
+    },
+    "latency": {
+      "single_view": {
+        "densenet121": {
+          "runs": 10,
+          "mean_ms": 51.07,
+          "p50_ms": 51.24,
+          "p95_ms": 59.31,
+          "min_ms": 42.73,
+          "max_ms": 63.35,
+          "sample_top_class": 6,
+          "sample_confidence": 0.988
+        },
+        "resnet50": {
+          "runs": 10,
+          "mean_ms": 36.77,
+          "p50_ms": 37.41,
+          "p95_ms": 39.6,
+          "min_ms": 33.75,
+          "max_ms": 40.68,
+          "sample_top_class": 6,
+          "sample_confidence": 0.8664
+        },
+        "vit_b16": {
+          "runs": 10,
+          "mean_ms": 111.91,
+          "p50_ms": 109.98,
+          "p95_ms": 121.8,
+          "min_ms": 107.14,
+          "max_ms": 128.97,
+          "sample_top_class": 6,
+          "sample_confidence": 0.9985
+        },
+        "ensemble": {
+          "runs": 10,
+          "mean_ms": 201.1,
+          "p50_ms": 195.88,
+          "p95_ms": 238.87,
+          "min_ms": 180.21,
+          "max_ms": 252.36,
+          "sample_top_class": 6,
+          "sample_confidence": 0.951
+        }
+      },
+      "tta_2view": {
+        "densenet121": {
+          "runs": 10,
+          "mean_ms": 70.32,
+          "p50_ms": 66.75,
+          "p95_ms": 82.79,
+          "min_ms": 62.93,
+          "max_ms": 87.03,
+          "sample_top_class": 6,
+          "sample_confidence": 0.9879
+        },
+        "resnet50": {
+          "runs": 10,
+          "mean_ms": 62.69,
+          "p50_ms": 62.06,
+          "p95_ms": 68.54,
+          "min_ms": 55.12,
+          "max_ms": 69.39,
+          "sample_top_class": 6,
+          "sample_confidence": 0.89
+        },
+        "vit_b16": {
+          "runs": 10,
+          "mean_ms": 196.78,
+          "p50_ms": 196.06,
+          "p95_ms": 202.89,
+          "min_ms": 190.92,
+          "max_ms": 204.6,
+          "sample_top_class": 6,
+          "sample_confidence": 0.9985
+        },
+        "ensemble": {
+          "runs": 10,
+          "mean_ms": 333.53,
+          "p50_ms": 329.42,
+          "p95_ms": 355.58,
+          "min_ms": 321.32,
+          "max_ms": 362.1,
+          "sample_top_class": 6,
+          "sample_confidence": 0.9588
+        }
+      }
+    },
+    "classification_eval": null
+  }
+}

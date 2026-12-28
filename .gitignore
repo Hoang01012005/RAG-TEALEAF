@@ -1,0 +1,55 @@
+# Khóa bí mật và cấu hình riêng của máy
+.env
+.env.*
+!.env.example
+
+# Bản sao lưu, báo cáo, công cụ tải về
+/backup_*/
+/Claude outputs/
+/tools/
+/start_public.ps1
+*.docx
+~$*
+
+# Thư mục sinh ra khi chạy
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+*.log
+/backend/data/vector_store/
+/frontend/.bolt/
+
+# Trọng số nặng (cách lấy: xem README.md)
+/backend/best_resnet50/
+/backend/best_vit_b16/
+/backend/data/leaf_gate/dinov2_small.safetensors
+
+# Tài liệu gốc của bên khác; ứng dụng chỉ cần data/processed/
+/backend/data/raw/*.pdf
+
+# Đo đạc: giữ bộ câu hỏi, mã chạy và bảng kết quả; bỏ nhật ký thô và mã nháp
+/backend/data/benchmark/chatbot/ket_qua_truoc_cai_tien/
+/backend/data/benchmark/chatbot/ket_qua_sau_cai_tien/
+/backend/data/benchmark/chatbot/thu_doc_ca_tai_lieu/
+/backend/data/benchmark/chatbot/ta_dau_hieu_28-12/
+/backend/data/benchmark/chatbot/tri_nho_hoi_thoai/
+/backend/data/benchmark/chatbot/cong_cu/*
+!/backend/data/benchmark/chatbot/cong_cu/run_eval.py
+!/backend/data/benchmark/chatbot/cong_cu/load_test.py
+/backend/data/benchmark/chatbot/cau_hoi_doi_thuong/cong_cu/
+/backend/data/benchmark/chatbot/cau_hoi_doi_thuong/hoi_quy_321_cau/
+/backend/data/benchmark/chatbot/cau_hoi_doi_thuong/kq_*.json
+/backend/data/benchmark/chatbot/cau_hoi_doi_thuong/tao_bo_de.py
+/backend/data/benchmark/chatbot/cau_hoi_doi_thuong/kiem_tra_de.py
+/backend/data/benchmark/chatbot/cau_hoi_doi_thuong/niem_phong.txt
+
+# Hệ điều hành, trình soạn thảo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

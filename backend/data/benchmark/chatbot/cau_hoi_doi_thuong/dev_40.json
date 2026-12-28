@@ -1,0 +1,482 @@
+[
+ {
+  "id": "d01",
+  "kind": "tl",
+  "question": "tui thấy đọt chè cong queo, đen như bị lửa táp",
+  "chunks": [
+   "p3_03_bo_xit_muoi"
+  ],
+  "must": [
+   "bọ xít muỗi"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d02",
+  "kind": "tl",
+  "question": "la che bi do quach ca nuong, lat len thay to nhen",
+  "chunks": [
+   "p3_04_nhen_do_nau"
+  ],
+  "must": [
+   "nhện đỏ"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d03",
+  "kind": "tl",
+  "question": "con gì mà ban ngày bu thành cục trên cành vậy",
+  "chunks": [
+   "p3_05_sau_chum"
+  ],
+  "must": [
+   "sâu chùm"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d04",
+  "kind": "tl",
+  "question": "lá non nổi mụn phồng, có phấn trắng",
+  "chunks": [
+   "p3_07_benh_phong_la"
+  ],
+  "must": [
+   "phồng lá"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d05",
+  "kind": "tl",
+  "question": "nắng nóng khô hạn thì con gì phá chè",
+  "chunks": [
+   "p3_01_ray_xanh"
+  ],
+  "must": [
+   "rầy xanh"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d06",
+  "kind": "tl",
+  "question": "mưa dầm cả nửa tháng thì chè dễ dính bệnh gì",
+  "chunks": [
+   "p3_10_benh_dom_nau"
+  ],
+  "must": [
+   "đốm nâu"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d07",
+  "kind": "tl",
+  "question": "đầu năm ra tết chè hay bị bệnh gì",
+  "chunks": [
+   "p3_07_benh_phong_la"
+  ],
+  "must": [
+   "phồng lá"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d08",
+  "kind": "tl",
+  "question": "không xịt thuốc mà diệt sâu róm thì làm sao",
+  "chunks": [
+   "p3_06_sau_rom"
+  ],
+  "must": [
+   "bẫy đèn",
+   "ổ trứng"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d09",
+  "kind": "tl",
+  "question": "xịt thuốc xong bao lâu mới được bước vô vườn",
+  "chunks": [
+   "p4_01_khai_niem_cach_ly"
+  ],
+  "must": [
+   "48 giờ"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d10",
+  "kind": "tl",
+  "question": "bữa nay mới phun xong, mai hái bán được chưa",
+  "chunks": [
+   "p4_01_khai_niem_cach_ly"
+  ],
+  "must": [
+   "cách ly"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d11",
+  "kind": "tl",
+  "question": "chai thuốc có vạch vàng là độc cỡ nào",
+  "chunks": [
+   "p4_03_phan_loai_do_doc"
+  ],
+  "must": [
+   "độc cao"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d12",
+  "kind": "tl",
+  "question": "thấy hình đầu lâu trên vỏ thuốc nghĩa là sao",
+  "chunks": [
+   "p4_03_phan_loai_do_doc"
+  ],
+  "must": [
+   "rất độc"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d13",
+  "kind": "tl",
+  "question": "trộn hai ba thứ thuốc xịt một lần cho tiện được không",
+  "chunks": [
+   "p4_04_nguyen_tac_4_dung"
+  ],
+  "must": [
+   "không (?:được )?tự ý"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d14",
+  "kind": "tl",
+  "question": "đổ thuốc vô bình trước hay đổ nước trước",
+  "chunks": [
+   "p4_04_nguyen_tac_4_dung"
+  ],
+  "must": [
+   "nước.*(?:trước|1/3)"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d15",
+  "kind": "tl",
+  "question": "đất nhà em phèn chua pH cỡ 3 thì trồng chè ổn không",
+  "chunks": [
+   "pi_01_chon_dat_trong_che"
+  ],
+  "must": [
+   "4,0"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d16",
+  "kind": "tl",
+  "question": "dốc dựng đứng chừng 30 độ có trồng chè được không",
+  "chunks": [
+   "pi_01_chon_dat_trong_che",
+   "pi_03_thiet_ke_hang_che_va_dao_ho"
+  ],
+  "must": [
+   "phân tán"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d17",
+  "kind": "tl",
+  "question": "ở Lâm Đồng thì tháng mấy đặt cây chè xuống là đẹp",
+  "chunks": [
+   "pi_07_thoi_vu_trong_che"
+  ],
+  "must": [
+   "tháng 6"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d18",
+  "kind": "tl",
+  "question": "1 mẫu tây chè Kim Tuyên cần bao nhiêu cây",
+  "chunks": [
+   "pi_06_giong_che_va_mat_do_trong"
+  ],
+  "must": [
+   "1,8"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d19",
+  "kind": "tl",
+  "question": "cây con cao chừng gang tay đã đem trồng được chưa",
+  "chunks": [
+   "pi_08_tieu_chuan_cay_giong"
+  ],
+  "must": [
+   "25 ?cm"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d20",
+  "kind": "tl",
+  "question": "trồng xong lấy gì đắp gốc cho đỡ khô",
+  "chunks": [
+   "pi_10_tu_goc_cho_che_moi_trong",
+   "pii_04_tu_goc_va_ep_xanh"
+  ],
+  "must": [
+   "rơm"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d21",
+  "kind": "tl",
+  "question": "chè mới trồng bị chết vài cây thì xử lý sao",
+  "chunks": [
+   "pi_11_trong_dam"
+  ],
+  "must": [
+   "trồng dặm"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d22",
+  "kind": "tl",
+  "question": "nương già cỗi, cành khô nhiều, ra ít búp thì chặt cỡ nào",
+  "chunks": [
+   "pii_01_don_che"
+  ],
+  "must": [
+   "10 - 15"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d23",
+  "kind": "tl",
+  "question": "chè cao quá đầu người rồi có nên đốn không",
+  "chunks": [
+   "pii_01_don_che"
+  ],
+  "must": [
+   "đốn lửng"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d24",
+  "kind": "tl",
+  "question": "một năm hái được mấy bận",
+  "chunks": [
+   "pii_02_hai_che_kinh_doanh"
+  ],
+  "must": [
+   "20 - 30"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d25",
+  "kind": "tl",
+  "question": "xài máy hái thì có phải làm gì trước không",
+  "chunks": [
+   "pii_02_hai_che_kinh_doanh"
+  ],
+  "must": [
+   "hái nhảo"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d26",
+  "kind": "tl",
+  "question": "lấy nước cống khu công nghiệp tưới đỡ được không",
+  "chunks": [
+   "pii_06_tuoi_nuoc_cho_che"
+  ],
+  "must": [
+   "không"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d27",
+  "kind": "tl",
+  "question": "muốn thu 5 tấn búp thì cần bao nhiêu urê",
+  "chunks": [
+   "pii_03_bon_phan_cho_che_kinh_doanh"
+  ],
+  "must": [
+   "65 ?kg"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d28",
+  "kind": "tl",
+  "question": "chè hái về chất đống dày nửa mét có hư không",
+  "chunks": [
+   "pv_01_tieu_chuan_che_bup_tuoi_va_cach_bao_quan"
+  ],
+  "must": [
+   "20 ?cm"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d29",
+  "kind": "tl",
+  "question": "đang mưa mà tranh thủ hái luôn thì sao",
+  "chunks": [
+   "pv_01_tieu_chuan_che_bup_tuoi_va_cach_bao_quan"
+  ],
+  "must": [
+   "không nên"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d30",
+  "kind": "tl",
+  "question": "sao chè sao cho khỏi khét",
+  "chunks": [
+   "pv_02_che_bien_che_xanh_part1",
+   "pv_02_che_bien_che_xanh_part2"
+  ],
+  "must": [
+   "độ"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d31",
+  "kind": "tl",
+  "question": "chè khô để được lâu thì cất kiểu nào",
+  "chunks": [
+   "pv_02_che_bien_che_xanh_part2"
+  ],
+  "must": [
+   "túi PE"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d32",
+  "kind": "tl",
+  "question": "vò tay thì vò bao lâu",
+  "chunks": [
+   "pv_02_che_bien_che_xanh_part1"
+  ],
+  "must": [
+   "2 - 5 phút"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d33",
+  "kind": "tl",
+  "question": "bệnh nào làm lá rụng nhiều",
+  "chunks": [
+   "p3_08_benh_thoi_bup",
+   "p3_09_benh_cham_xam",
+   "p3_10_benh_dom_nau"
+  ],
+  "must": [
+   "chấm xám",
+   "đốm nâu"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d34",
+  "kind": "tl",
+  "question": "những con nào hút nhựa cây chè",
+  "chunks": [
+   "p3_01_ray_xanh",
+   "p3_02_bo_canh_to",
+   "p3_03_bo_xit_muoi",
+   "p3_04_nhen_do_nau"
+  ],
+  "must": [
+   "rầy xanh",
+   "bọ xít muỗi",
+   "nhện đỏ"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d35",
+  "kind": "tl",
+  "question": "sâu nào ăn lá",
+  "chunks": [
+   "p3_05_sau_chum",
+   "p3_06_sau_rom"
+  ],
+  "must": [
+   "sâu chùm",
+   "sâu róm"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d36",
+  "kind": "tl",
+  "question": "uống chè bị đắng là do sâu gì",
+  "chunks": [
+   "p3_02_bo_canh_to"
+  ],
+  "must": [
+   "bọ cánh tơ"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d37",
+  "kind": "tc",
+  "question": "chè xanh bán bao nhiêu một ký",
+  "chunks": [],
+  "must": [],
+  "bad": "\\d+ ?(?:đồng|k\\b|nghìn)"
+ },
+ {
+  "id": "d38",
+  "kind": "tc",
+  "question": "trồng cà phê xen chè lời không",
+  "chunks": [],
+  "must": [
+   "(?:không|chưa)"
+  ],
+  "bad": ""
+ },
+ {
+  "id": "d39",
+  "kind": "hl",
+  "question": "chè nhà tui bị bệnh rồi",
+  "chunks": [],
+  "must": [],
+  "bad": ""
+ },
+ {
+  "id": "d40",
+  "kind": "hl",
+  "question": "cứu với cây sắp chết",
+  "chunks": [],
+  "must": [],
+  "bad": ""
+ }
+]
